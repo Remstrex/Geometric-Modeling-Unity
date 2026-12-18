@@ -26,3 +26,12 @@ TP2 : Ouverture et sauvegarde de fichiers OFF ✅
 - Centrage sur le centre de gravité et normalisation des coordonnées entre -1 et 1 (cases Centrer et Normaliser).
 - Normales calculées par triangle (case NormalesParTriangle, à comparer avec les normales lissées).
 - Export : clic droit sur le composant → Retirer des facettes et exporter. Retire NbFacettesARetirer facettes et les sommets inutilisés, puis écrit le fichier CheminExport.
+
+TP3 : Modèles volumiques ✅
+
+**Script dans Assets/TP3 :**
+
+- VolumeGenerator : énumération spatiale de sphères. La boîte englobante des sphères est subdivisée en cubes de côté TailleCube, et un cube est affiché si son centre est dans les sphères.
+- Spheres : liste de sphères (centre, rayon), 2 au départ.
+- Melange : Union (cube dans au moins une sphère) ou Intersection (cube dans toutes les sphères).
+- TailleCube : règle la résolution du volume.
